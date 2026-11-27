@@ -16,7 +16,8 @@ I direct multi-model AI systems in daily production. I don't write the code myse
 | Decision council | 4 frontier models (ChatGPT, Grok, Gemini, Muse) seated under written laws, every ruling logged |
 | API gateway | Self-hosted; meters 3 model providers, per-agent budgets and daily caps, full audit log |
 | Fiction published | 8 complete series on Pocket FM — 62 episodes each, ~862,000 words |
-| Fiction drafted | 28 further series, complete drafts — 2,960,852 words, 1,736 episodes |
+| Fiction written, uploading | 28 further series, written in full — 2,960,852 words, 1,736 episodes; publication ongoing (ninth series uploading now) |
+| Fiction written, total | 36 complete series — ~3.82 million words |
 | Skills audited | 87 house-authored agent skills; a 9-skill commercial core validated by controlled test |
 | Tools evaluated | 100+ AI tools and platforms, graded written verdicts |
 
