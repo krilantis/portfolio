@@ -15,3 +15,5 @@
 **Part 4 — The Pocket FM turn-in docket (2026-11-25).** [Docket](part4-pocketfm-turn-in-docket.md) — the verified groundwork for the publishing slate: every figure counted first-hand from the manuscripts on disk — 28 series with complete 62-episode drafts, 2,960,852 words across 1,736 episodes, every episode inside the platform's 1,000–5,000-word band, each series mapped to its contest and deadline. (Eight of these series have since been published in full; see the README slate.)
 
 **Part 5 — The decisions docket.** [Excerpts](part5-decisions-docket.md) — the founder's rulings behind this work, dated, in his own words where the record holds them: the working-base requirement, the home-base ruling, the build verdict, the pipeline shape, the house rules, the public shelf.
+
+**Part 6 — The gate register.** [Register](part6-gate-register.md) — the eleven independent quality gates standing between AI work and release in this operation, each with its pass rule, plus the design principles behind them: checks outside the worker's writable area, finish rules in code, negative controls mandatory, new gates born in observe mode.
