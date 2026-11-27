@@ -6,6 +6,8 @@ I direct multi-model AI systems in daily production. I don't write the code myse
 
 📄 **[Resume (PDF)](resume.pdf)** · 💻 **[Platform base — ArtcraftBot](https://github.com/krilantis/ArtcraftBot)** · 📂 **[The docket — exhibits](exhibits/EXHIBITS.md)**
 
+**Storefronts:** [Shopify — AI Conglomerate](https://shop.aiconglomerate.net) · [Etsy — Krilantis](https://www.etsy.com/shop/Krilantis) · [itch.io](https://krilantis.itch.io) · [Gumroad](https://caglebob.gumroad.com)
+
 ## The operation, in numbers
 
 | | |
